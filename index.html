@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIoT4SE–2026 | Student Research Symposium | NIST University</title>
+  <meta name="description"
+    content="AIoT Innovations for a Sustainable Environment – Student Research Symposium 2026, organized by NIST University, Berhampur, on 9th April 2026." />
+  <link rel="icon" href="nlogo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <img src="nlogo.png" alt="NIST University Logo" class="nav-logo" />
+        <div class="nav-text">
+          <span class="nav-title">AIoT4SE–2026</span>
+          <span class="nav-sub">NIST University</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#scope">Scope</a></li>
+        <li><a href="#dates">Dates</a></li>
+        <li><a href="#submission">Submission</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="register.html" class="btn-register">Register Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Call for Papers · Hybrid Mode · April 9, 2026
+      </div>
+      <div class="hero-logo-wrap">
+        <img src="nlogo.png" alt="NIST University" class="hero-logo" />
+      </div>
+      <h1 class="hero-title">
+        AIoT Innovations<br />
+        <span class="gradient-text">for a Sustainable</span><br />
+        Environment
+      </h1>
+      <p class="hero-sym">Student Research Symposium &nbsp;|&nbsp; AIoT4SE–2026</p>
+      <p class="hero-org">
+        Department of Computer Science and Engineering<br />
+        <strong>NIST University, Berhampur – 761008, Odisha, India</strong>
+      </p>
+      <div class="hero-buttons">
+        <a href="register.html" class="btn btn-primary" id="hero-register-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+          </svg>
+          Register Now
+        </a>
+        <a href="#about" class="btn btn-outline">
+          Learn More
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </a>
+      </div>
+      <div class="hero-countdown" id="countdown">
+        <div class="countdown-item"><span id="cd-days">00</span><label>Days</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item"><span id="cd-hours">00</span><label>Hours</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item"><span id="cd-mins">00</span><label>Minutes</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item"><span id="cd-secs">00</span><label>Seconds</label></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Keynote Talks</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Submission Categories</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Focus Areas</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">Hybrid</span>
+        <span class="stat-label">Online + Offline</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About the Event</span>
+        <h2 class="section-title">About the Symposium</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>The <strong>Department of Computer Science and Engineering, NIST University, Berhampur</strong>, is pleased
+            to announce the <em>Student Research Symposium on AIoT Innovations for a Sustainable Environment
+              (AIoT4SE–2026)</em>, to be organized on the eve of <strong>World IoT Day 2026</strong>.</p>
+          <p>AIoT4SE–2026 aims to provide a dedicated platform for <strong>Undergraduate, Postgraduate, and Research
+              Scholars</strong> to present and discuss innovative research contributions in the rapidly emerging domain
+            of Artificial Intelligence of Things (AIoT).</p>
+          <p>The symposium emphasizes the integration of AI and IoT technologies to develop <strong>intelligent,
+              energy-efficient, and sustainable solutions</strong> for addressing pressing environmental and societal
+            challenges.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🎤</div>
+              <span>Keynote Talks</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">📄</div>
+              <span>Technical Presentations</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🖼️</div>
+              <span>Poster Sessions</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🔬</div>
+              <span>Prototype Demos</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="event-info-card">
+            <div class="info-header">
+              <img src="nlogo.png" alt="NIST" class="info-logo" />
+              <div>
+                <p class="info-sym-name">AIoT4SE–2026</p>
+                <p class="info-sym-tag">Student Research Symposium</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📅</span>
+              <div>
+                <p class="info-label">Date</p>
+                <p class="info-val">9th April 2026 (Thursday)</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🌐</span>
+              <div>
+                <p class="info-label">Mode</p>
+                <p class="info-val">Hybrid (Online + Offline)</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📍</span>
+              <div>
+                <p class="info-label">Venue</p>
+                <p class="info-val">NIST University, Berhampur, Odisha</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🌍</span>
+              <div>
+                <p class="info-label">Occasion</p>
+                <p class="info-val">World IoT Day 2026</p>
+              </div>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-full" id="about-register-btn">Register for Free</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCOPE & FOCUS AREAS ===== -->
+  <section class="section section-dark" id="scope">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag light">Research Topics</span>
+        <h2 class="section-title light">Scope &amp; Focus Areas</h2>
+        <p class="section-sub light">Original and unpublished contributions are invited in (but not limited to) the
+          following areas:</p>
+      </div>
+      <div class="topics-grid">
+        <div class="topic-card">
+          <div class="topic-icon">🏗️</div>
+          <h3>AIoT Architectures</h3>
+          <p>Sustainable systems design and frameworks for next-gen AIoT deployments</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">⚡</div>
+          <h3>Edge Intelligence</h3>
+          <p>Low-power AIoT devices, edge computing, and on-device ML inferencing</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🌱</div>
+          <h3>Smart Energy &amp; Green Computing</h3>
+          <p>Renewable energy integration, smart grids, and sustainable data centers</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🌍</div>
+          <h3>Environmental Monitoring</h3>
+          <p>AIoT-driven climate analytics, pollution tracking, and ecosystem sensing</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🌾</div>
+          <h3>Precision Agriculture</h3>
+          <p>Smart irrigation, crop monitoring, soil intelligence, and agri-IoT systems</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🏙️</div>
+          <h3>Smart Cities</h3>
+          <p>Sustainable urban infrastructure, mobility, and citizen-centric platforms</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🏭</div>
+          <h3>Industrial AIoT</h3>
+          <p>Sustainable manufacturing, predictive maintenance, and Industry 4.0</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">🔐</div>
+          <h3>Secure &amp; Trustworthy AIoT</h3>
+          <p>Privacy-preserving systems, federated learning, and cyber-physical security</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">📊</div>
+          <h3>AI-Driven Analytics</h3>
+          <p>Big data intelligence, sustainability dashboards, and predictive modeling</p>
+        </div>
+        <div class="topic-card">
+          <div class="topic-icon">💡</div>
+          <h3>Student Innovations</h3>
+          <p>Prototypes, case studies, and novel concepts from student innovators</p>
+        </div>
+      </div>
+      <p class="interdisciplinary-note">
+        🔗 Interdisciplinary submissions integrating <strong>AI, IoT, Data Science, Embedded Systems, Cybersecurity, and
+          Sustainability</strong> are especially encouraged.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SUBMISSION CATEGORIES ===== -->
+  <section class="section" id="submission">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How to Participate</span>
+        <h2 class="section-title">Submission Categories</h2>
+      </div>
+      <div class="categories-row">
+        <div class="cat-card">
+          <div class="cat-num">01</div>
+          <div class="cat-icon">📃</div>
+          <h3>Full Research Paper</h3>
+          <p>Complete research with methodology, results, and contributions</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-num">02</div>
+          <div class="cat-icon">📝</div>
+          <h3>Short Paper / Work-in-Progress</h3>
+          <p>Preliminary findings or ongoing research ideas</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-num">03</div>
+          <div class="cat-icon">🖼️</div>
+          <h3>Poster Presentation</h3>
+          <p>Visual representation of your research findings and ideas</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-num">04</div>
+          <div class="cat-icon">🤖</div>
+          <h3>Working Prototype / Demo</h3>
+          <p>Live or video demonstration of a functional AIoT prototype</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-num">05</div>
+          <div class="cat-icon">🚀</div>
+          <h3>Innovation Idea Pitch</h3>
+          <p>Novel concepts and startup-style pitches for sustainable futures</p>
+        </div>
+      </div>
+
+      <!-- Guidelines -->
+      <div class="guidelines-grid">
+        <div class="guideline-block">
+          <h3>📋 Submission Guidelines</h3>
+          <ul>
+            <li>Papers must be original and not under consideration elsewhere</li>
+            <li>Submissions must adhere to the <strong>APA formatting guidelines</strong></li>
+            <li>All submissions will undergo a <strong>peer-review process</strong></li>
+            <li>Selected papers may be considered for publication in symposium proceedings or <strong>Google Scholar
+                indexed journals</strong></li>
+            <li><strong>First and corresponding author must be a student</strong></li>
+            <li>Papers should be submitted in <strong>PDF format</strong></li>
+          </ul>
+        </div>
+        <div class="guideline-block">
+          <h3>🎯 Target Participants</h3>
+          <ul>
+            <li>B.Tech / B.E Students</li>
+            <li>M.Tech / M.Sc Students</li>
+            <li>PhD Scholars</li>
+            <li>Interdisciplinary Student Teams</li>
+          </ul>
+          <div class="fee-box">
+            <h4>Registration Fee</h4>
+            <div class="fee-row">
+              <span>🇮🇳 India (Students / Research Scholars)</span>
+              <strong>₹ 500/-</strong>
+            </div>
+            <div class="fee-row">
+              <span>🌐 International (Students / Research Scholars)</span>
+              <strong>$ 50</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="submit-cta">
+        <p>Ready to submit your research?</p>
+        <a href="register.html" class="btn btn-primary btn-lg" id="submit-cta-btn">Submit Your Paper via
+          Registration</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPORTANT DATES ===== -->
+  <section class="section section-accent" id="dates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag light">Mark Your Calendar</span>
+        <h2 class="section-title light">Important Dates</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot active">1</div>
+          <div class="timeline-content">
+            <h3>Paper Submission Deadline</h3>
+            <p class="timeline-date">📅 26th March 2026</p>
+          </div>
+        </div>
+        <div class="timeline-connector"></div>
+        <div class="timeline-item">
+          <div class="timeline-dot">2</div>
+          <div class="timeline-content">
+            <h3>Notification of Acceptance</h3>
+            <p class="timeline-date">📅 31st March 2026</p>
+          </div>
+        </div>
+        <div class="timeline-connector"></div>
+        <div class="timeline-item">
+          <div class="timeline-dot">3</div>
+          <div class="timeline-content">
+            <h3>Camera-Ready Submission</h3>
+            <p class="timeline-date">📅 4th April 2026</p>
+          </div>
+        </div>
+        <div class="timeline-connector"></div>
+        <div class="timeline-item">
+          <div class="timeline-dot highlight">4</div>
+          <div class="timeline-content">
+            <h3>Symposium Day</h3>
+            <p class="timeline-date">🎓 9th April 2026 (Thursday)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Contact Information</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-avatar">BKM</div>
+          <h3>Dr. Brojo Kishore Mishra</h3>
+          <p class="contact-role">Professor and Head</p>
+          <p class="contact-dept">Department of Computer Science and Engineering</p>
+          <p class="contact-inst">NIST University, Berhampur, Odisha, India</p>
+          <div class="contact-links">
+            <a href="mailto:bkmishra@nist.edu" class="contact-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              bkmishra@nist.edu
+            </a>
+            <a href="tel:+919437875808" class="contact-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.29 6.29l.98-.98a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              +91 9437875808
+            </a>
+          </div>
+        </div>
+        <div class="contact-info-block">
+          <div class="cib-item">
+            <div class="cib-icon">🏛️</div>
+            <div>
+              <h4>About NIST University</h4>
+              <p>NIST University (National Institute of Science and Technology) is a premier technical institution in
+                Berhampur, Odisha, offering cutting-edge programs in engineering and technology.</p>
+            </div>
+          </div>
+          <div class="cib-item">
+            <div class="cib-icon">📬</div>
+            <div>
+              <h4>Submit Your Paper</h4>
+              <p>Papers should be in PDF format and submitted via the registration portal below. Make sure to complete
+                all fields and attach your manuscript.</p>
+              <a href="register.html" class="btn btn-primary" id="contact-register-btn">Go to Registration</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="nlogo.png" alt="NIST University" class="footer-logo" />
+        <div>
+          <p class="footer-title">AIoT4SE–2026</p>
+          <p class="footer-tagline">Intelligent Technologies for a Sustainable Tomorrow</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#scope">Scope</a>
+        <a href="#dates">Dates</a>
+        <a href="#submission">Submission</a>
+        <a href="#contact">Contact</a>
+        <a href="register.html">Register</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Department of CSE, NIST University, Berhampur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // === Navbar scroll effect ===
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // === Hamburger menu ===
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      hamburger.classList.remove('active');
+      navLinks.classList.remove('open');
+    }));
+
+    // === Countdown Timer (to April 9, 2026) ===
+    function updateCountdown() {
+      const target = new Date('2026-04-09T09:00:00+05:30').getTime();
+      const now = Date.now();
+      const diff = target - now;
+      if (diff <= 0) return;
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // === Particles ===
+    const canvas = document.createElement('canvas');
+    const pContainer = document.getElementById('particles');
+    pContainer.appendChild(canvas);
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = pContainer.offsetWidth;
+      canvas.height = pContainer.offsetHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    for (let i = 0; i < 60; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2.5 + 0.5,
+        dx: (Math.random() - 0.5) * 0.5,
+        dy: (Math.random() - 0.5) * 0.5,
+        opacity: Math.random() * 0.5 + 0.2
+      });
+    }
+
+    function drawParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,255,255,${p.opacity})`;
+        ctx.fill();
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+      });
+      requestAnimationFrame(drawParticles);
+    }
+    drawParticles();
+
+    // === Scroll reveal ===
+    const revealEls = document.querySelectorAll('.topic-card, .cat-card, .timeline-item, .stat-item, .about-text, .about-card, .contact-card, .guideline-block');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('revealed');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    // === Smooth scroll for anchor links ===
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+
+</html>

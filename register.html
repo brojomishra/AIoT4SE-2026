@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register – AIoT4SE–2026 | NIST University</title>
+    <meta name="description"
+        content="Register for the AIoT4SE–2026 Student Research Symposium at NIST University. Sign in with Google or fill out the form." />
+    <link rel="icon" href="nlogo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --blue-900: #0f2d6b;
+            --blue-800: #1a3f8f;
+            --blue-700: #1e4fa3;
+            --blue-600: #2563eb;
+            --blue-500: #3b82f6;
+            --blue-400: #60a5fa;
+            --blue-100: #dbeafe;
+            --blue-50: #eff6ff;
+            --dark: #0d1117;
+            --text: #1e293b;
+            --text-2: #475569;
+            --white: #ffffff;
+            --green: #10b981;
+            --red: #ef4444;
+            --radius: 14px;
+            --radius-sm: 8px;
+            --shadow-lg: 0 16px 48px rgba(14, 30, 80, 0.2);
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(150deg, var(--blue-900) 0%, #1a3a7a 40%, #0e2557 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 16px 60px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 70% 60% at 15% 40%, rgba(37, 99, 235, 0.22) 0%, transparent 60%),
+                radial-gradient(ellipse 55% 70% at 85% 20%, rgba(6, 182, 212, 0.12) 0%, transparent 55%);
+            pointer-events: none;
+        }
+
+        /* === TOP NAV === */
+        .reg-nav {
+            width: 100%;
+            max-width: 920px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 0 32px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .reg-nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .reg-nav-logo {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 4px;
+        }
+
+        .reg-nav-title {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            color: white;
+        }
+
+        .reg-nav-back {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.85rem;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color var(--transition);
+        }
+
+        .reg-nav-back:hover {
+            color: white;
+        }
+
+        /* === MAIN CARD === */
+        .reg-card {
+            width: 100%;
+            max-width: 920px;
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 24px;
+            box-shadow: var(--shadow-lg), 0 2px 0 rgba(255, 255, 255, 0.08) inset;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 340px 1fr;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* === LEFT PANEL === */
+        .reg-left {
+            background: linear-gradient(160deg, var(--blue-800), var(--blue-900));
+            padding: 44px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reg-left::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            right: -60px;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(96, 165, 250, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .reg-left-logo {
+            width: 68px;
+            height: 68px;
+            object-fit: contain;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 7px;
+            border: 3px solid rgba(255, 255, 255, 0.25);
+            margin-bottom: 24px;
+        }
+
+        .reg-left-event {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 8px;
+        }
+
+        .reg-left-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        .reg-left-title span {
+            background: linear-gradient(90deg, #60a5fa, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .reg-left-sub {
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.65);
+            line-height: 1.7;
+            margin-bottom: 32px;
+        }
+
+        .reg-info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .reg-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .reg-info-icon {
+            font-size: 1rem;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .reg-info-item strong {
+            color: white;
+            display: block;
+            font-size: 0.82rem;
+        }
+
+        .fee-chips {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+        }
+
+        .fee-chip {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 50px;
+            padding: 7px 14px;
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 500;
+        }
+
+        /* === RIGHT PANEL: FORM === */
+        .reg-right {
+            padding: 44px 40px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .reg-right-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+
+        .reg-right-sub {
+            font-size: 0.88rem;
+            color: var(--text-2);
+            margin-bottom: 28px;
+        }
+
+        /* === GOOGLE BUTTON === */
+        .btn-google {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            padding: 13px 20px;
+            border-radius: 10px;
+            border: 1.5px solid #e2e8f0;
+            background: white;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text);
+            cursor: pointer;
+            transition: background var(--transition), box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+        }
+
+        .btn-google:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            transform: translateY(-1px);
+        }
+
+        .btn-google svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        /* === DIVIDER === */
+        .or-divider {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 22px 0;
+            color: #94a3b8;
+            font-size: 0.82rem;
+            font-weight: 500;
+        }
+
+        .or-divider::before,
+        .or-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #e2e8f0;
+        }
+
+        /* === FORM === */
+        .reg-form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text);
+            letter-spacing: 0.01em;
+        }
+
+        .form-group label .req {
+            color: var(--red);
+            margin-left: 2px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 11px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background: white;
+            transition: border-color var(--transition), box-shadow var(--transition);
+            outline: none;
+            appearance: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--blue-500);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #94a3b8;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 24 24' stroke='%2394a3b8'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            padding-right: 36px;
+        }
+
+        .file-upload-wrap {
+            border: 2px dashed #e2e8f0;
+            border-radius: var(--radius-sm);
+            padding: 18px;
+            text-align: center;
+            cursor: pointer;
+            transition: border-color var(--transition), background var(--transition);
+            position: relative;
+        }
+
+        .file-upload-wrap:hover {
+            border-color: var(--blue-500);
+            background: var(--blue-50);
+        }
+
+        .file-upload-wrap input[type="file"] {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            cursor: pointer;
+            border: none;
+            padding: 0;
+        }
+
+        .file-upload-wrap:focus-within {
+            border-color: var(--blue-500);
+            background: var(--blue-50);
+        }
+
+        .file-upload-icon {
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+
+        .file-upload-label {
+            font-size: 0.83rem;
+            color: var(--text-2);
+        }
+
+        .file-upload-label strong {
+            color: var(--blue-600);
+        }
+
+        .file-name-display {
+            font-size: 0.78rem;
+            color: var(--green);
+            margin-top: 4px;
+            display: none;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.84rem;
+            color: var(--text-2);
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            margin-top: 3px;
+            accent-color: var(--blue-600);
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .checkbox-group a {
+            color: var(--blue-600);
+            text-decoration: underline;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 700;
+            font-family: 'Outfit', sans-serif;
+            cursor: pointer;
+            transition: transform var(--transition), box-shadow var(--transition);
+            box-shadow: 0 4px 18px rgba(37, 99, 235, 0.4);
+            letter-spacing: 0.01em;
+            margin-top: 4px;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(37, 99, 235, 0.55);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        /* === SUCCESS STATE === */
+        .success-overlay {
+            display: none;
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, 0.98);
+            z-index: 10;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 24px;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .success-overlay.show {
+            display: flex;
+        }
+
+        .success-check {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--green), #059669);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.4rem;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 32px rgba(16, 185, 129, 0.35);
+            animation: popIn 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+        }
+
+        @keyframes popIn {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            70% {
+                transform: scale(1.15);
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .success-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+
+        .success-sub {
+            font-size: 0.95rem;
+            color: var(--text-2);
+            max-width: 400px;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .success-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+            color: white;
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            box-shadow: 0 4px 16px rgba(37, 99, 235, 0.4);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+
+        .success-back:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(37, 99, 235, 0.55);
+        }
+
+        /* === FOOTER === */
+        .reg-footer {
+            margin-top: 28px;
+            font-size: 0.78rem;
+            color: rgba(255, 255, 255, 0.4);
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 920px) {
+            .reg-card {
+                grid-template-columns: 1fr;
+                border-radius: 0;
+                box-shadow: none;
+            }
+
+            .reg-left {
+                padding: 36px 24px;
+            }
+
+            .reg-right {
+                padding: 36px 24px;
+            }
+
+            body {
+                padding: 0;
+                background: var(--blue-900);
+            }
+
+            .reg-nav {
+                padding: 16px 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .reg-left-title {
+                font-size: 1.8rem;
+            }
+
+            .reg-right-title {
+                font-size: 1.4rem;
+            }
+
+            .fee-chips {
+                display: flex;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .btn-google {
+                font-size: 0.88rem;
+                padding: 11px 16px;
+            }
+
+            .btn-submit {
+                font-size: 0.95rem;
+            }
+
+            .reg-info-item {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Nav -->
+    <nav class="reg-nav">
+        <a href="index.html" class="reg-nav-brand">
+            <img src="nlogo.png" alt="NIST University" class="reg-nav-logo" />
+            <span class="reg-nav-title">AIoT4SE–2026</span>
+        </a>
+        <a href="index.html" class="reg-nav-back">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M19 12H5M12 5l-7 7 7 7" />
+            </svg>
+            Back to Main Site
+        </a>
+    </nav>
+
+    <!-- Main Registration Card -->
+    <div class="reg-card" id="reg-card">
+
+        <!-- Success Overlay -->
+        <div class="success-overlay" id="success-overlay">
+            <div class="success-check">✓</div>
+            <h2 class="success-title">You're Registered!</h2>
+            <p class="success-sub">Thank you for registering for <strong>AIoT4SE–2026</strong>. A confirmation has been
+                noted. You'll hear from us at <strong id="success-email"></strong> with further details.</p>
+            <a href="index.html" class="success-back">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+                Return to Home
+            </a>
+        </div>
+
+        <!-- Left Panel -->
+        <div class="reg-left">
+            <img src="nlogo.png" alt="NIST University" class="reg-left-logo" />
+            <p class="reg-left-event">Student Research Symposium</p>
+            <h1 class="reg-left-title">AIoT<span>4SE</span>–2026</h1>
+            <p class="reg-left-sub">AIoT Innovations for a Sustainable Environment, organized by Dept. of CSE, NIST
+                University, Berhampur.</p>
+            <div class="reg-info-list">
+                <div class="reg-info-item">
+                    <span class="reg-info-icon">📅</span>
+                    <div>
+                        <strong>Date</strong>
+                        9th April 2026 (Thursday)
+                    </div>
+                </div>
+                <div class="reg-info-item">
+                    <span class="reg-info-icon">🌐</span>
+                    <div>
+                        <strong>Mode</strong>
+                        Hybrid – Online + Offline
+                    </div>
+                </div>
+                <div class="reg-info-item">
+                    <span class="reg-info-icon">📝</span>
+                    <div>
+                        <strong>Submission Deadline</strong>
+                        26th March 2026
+                    </div>
+                </div>
+                <div class="reg-info-item">
+                    <span class="reg-info-icon">📬</span>
+                    <div>
+                        <strong>Contact</strong>
+                        bkmishra@nist.edu
+                    </div>
+                </div>
+            </div>
+            <div class="fee-chips">
+                <div class="fee-chip">🇮🇳 India – ₹500</div>
+                <div class="fee-chip">🌐 International – $50</div>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="reg-right">
+            <h2 class="reg-right-title">Register for the Symposium</h2>
+            <p class="reg-right-sub">Sign in quickly with your Google account or fill in the form below.</p>
+
+            <!-- Google Sign-In -->
+            <button class="btn-google" id="btn-google" onclick="handleGoogleSignIn()">
+                <svg viewBox="0 0 48 48">
+                    <path fill="#FFC107"
+                        d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.5 6.5 29.6 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z" />
+                    <path fill="#FF3D00"
+                        d="M6.3 14.7l6.6 4.8C14.5 16 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.5 6.5 29.6 4 24 4 16.3 4 9.7 8.4 6.3 14.7z" />
+                    <path fill="#4CAF50"
+                        d="M24 44c5.4 0 10.3-2 14-5.2l-6.5-5.5C29.6 35.1 26.9 36 24 36c-5.3 0-9.7-3.3-11.3-8H6.1C9.5 35.6 16.3 44 24 44z" />
+                    <path fill="#1976D2"
+                        d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.2-4.3 5.5l6.5 5.5c-.5.4 7.5-5.4 7.5-15 0-1.3-.1-2.6-.4-3.9z" />
+                </svg>
+                Continue with Google
+            </button>
+
+            <div class="or-divider">or register manually</div>
+
+            <!-- Registration Form -->
+            <form class="reg-form" id="reg-form" onsubmit="handleFormSubmit(event)" novalidate>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name <span class="req">*</span></label>
+                        <input type="text" id="first-name" name="firstName" placeholder="e.g. Arjun" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name <span class="req">*</span></label>
+                        <input type="text" id="last-name" name="lastName" placeholder="e.g. Sharma" required />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="req">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 XXXXXXXXXX" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Country <span class="req">*</span></label>
+                        <select id="country" name="country" required>
+                            <option value="">Select Country</option>
+                            <option value="India" selected>India</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">United Kingdom</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Germany">Germany</option>
+                            <option value="Singapore">Singapore</option>
+                            <option value="UAE">UAE</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="institution">Institution / University Name <span class="req">*</span></label>
+                    <input type="text" id="institution" name="institution" placeholder="e.g. NIST University, Berhampur"
+                        required />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="program">Program / Degree <span class="req">*</span></label>
+                        <select id="program" name="program" required>
+                            <option value="">Select Program</option>
+                            <option>B.Tech / B.E</option>
+                            <option>M.Tech / M.E</option>
+                            <option>M.Sc</option>
+                            <option>PhD</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Submission Category <span class="req">*</span></label>
+                        <select id="category" name="category" required>
+                            <option value="">Select Category</option>
+                            <option>Full Research Paper</option>
+                            <option>Short Paper / Work-in-Progress</option>
+                            <option>Poster Presentation</option>
+                            <option>Working Prototype / Demo</option>
+                            <option>Innovation Idea Pitch</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="paper-title">Paper / Project Title <span class="req">*</span></label>
+                    <input type="text" id="paper-title" name="paperTitle"
+                        placeholder="Enter your paper or project title" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="abstract">Abstract <span class="req">*</span></label>
+                    <textarea id="abstract" name="abstract" rows="3"
+                        placeholder="Briefly describe your paper / project (150–300 words)" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Upload Paper (PDF)</label>
+                    <div class="file-upload-wrap" id="file-wrap">
+                        <input type="file" id="paper-file" name="paperFile" accept=".pdf"
+                            onchange="handleFileSelect(this)" />
+                        <div class="file-upload-icon">📎</div>
+                        <p class="file-upload-label"><strong>Click to browse</strong> or drag and drop your PDF here</p>
+                        <p class="file-name-display" id="file-name-display"></p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mode">Participation Mode <span class="req">*</span></label>
+                    <select id="mode" name="mode" required>
+                        <option value="">Select Mode</option>
+                        <option>Online (Virtual)</option>
+                        <option>Offline (On-site at NIST University)</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required />
+                    <label for="terms">
+                        I confirm that my submission is original, not published elsewhere, and I agree to the
+                        <a href="index.html#submission">submission guidelines</a> of AIoT4SE–2026.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit" id="btn-submit">
+                    ✦ Submit Registration
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <p class="reg-footer">&copy; 2026 Dept. of CSE, NIST University, Berhampur, Odisha. All rights reserved.</p>
+
+    <script>
+        // ---- File select handler ----
+        function handleFileSelect(input) {
+            const display = document.getElementById('file-name-display');
+            if (input.files && input.files.length > 0) {
+                display.textContent = '✓ ' + input.files[0].name;
+                display.style.display = 'block';
+            }
+        }
+
+        // ---- Google Sign In ----
+        function handleGoogleSignIn() {
+            const btn = document.getElementById('btn-google');
+            btn.innerHTML = '<span style="display:inline-block;width:18px;height:18px;border:2px solid #e2e8f0;border-top-color:#2563eb;border-radius:50%;animation:spin .7s linear infinite"></span> Connecting to Google...';
+            btn.disabled = true;
+
+            // Inject spinner keyframes
+            const style = document.createElement('style');
+            style.textContent = '@keyframes spin { to { transform: rotate(360deg); } }';
+            document.head.appendChild(style);
+
+            // Simulate OAuth redirect after 1.5s
+            setTimeout(() => {
+                // Pre-fill placeholder data to simulate Google account autofill
+                document.getElementById('first-name').value = 'Google';
+                document.getElementById('last-name').value = 'User';
+                document.getElementById('email').value = 'yourname@gmail.com';
+
+                btn.innerHTML = '✓ &nbsp;Signed in via Google — Complete the form below';
+                btn.style.background = '#f0fdf4';
+                btn.style.borderColor = '#86efac';
+                btn.style.color = '#15803d';
+                btn.disabled = false;
+
+                // Scroll to form
+                document.getElementById('reg-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 1500);
+        }
+
+        // ---- Form submit ----
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+
+            // Basic validation
+            const required = form.querySelectorAll('[required]');
+            let valid = true;
+            required.forEach(field => {
+                if (field.type === 'checkbox') {
+                    field.style.outline = field.checked ? '' : '2px solid #ef4444';
+                    if (!field.checked) valid = false;
+                } else {
+                    field.style.borderColor = field.value.trim() ? '' : '#ef4444';
+                    if (!field.value.trim()) valid = false;
+                }
+            });
+            if (!valid) {
+                const first = form.querySelector('[required]:invalid, [required][style*="ef4444"]');
+                if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            const btn = document.getElementById('btn-submit');
+            btn.innerHTML = '<span style="display:inline-block;width:18px;height:18px;border:2px solid rgba(255,255,255,0.3);border-top-color:white;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:8px"></span> Submitting...';
+            btn.disabled = true;
+
+            const emailVal = document.getElementById('email').value;
+            document.getElementById('success-email').textContent = emailVal;
+
+            setTimeout(() => {
+                document.getElementById('success-overlay').classList.add('show');
+            }, 1800);
+        }
+
+        // Remove red border on input
+        document.querySelectorAll('input, select, textarea').forEach(el => {
+            el.addEventListener('input', () => { el.style.borderColor = ''; el.style.outline = ''; });
+        });
+    </script>
+</body>
+
+</html>

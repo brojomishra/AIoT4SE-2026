@@ -1,0 +1,18 @@
+{
+  "name": "aiotse2026",
+  "version": "1.0.0",
+  "description": "Student Research Symposium on AIoT Innovations for a Sustainable Environment",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "build": "echo 'Static site: No build step required'"
+  },
+  "keywords": [
+    "AIoT",
+    "Sustainability",
+    "Symposium"
+  ],
+  "author": "NIST University",
+  "license": "ISC"
+}

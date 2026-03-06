@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: aiotsedata-2026
+    runtime: static
+    staticPublishPath: "."
+    headers:
+      - path: "/*"
+        name: "Cache-Control"
+        value: "max-age=31536000"
+    routes:
+      - type: rewrite
+        source: "/"
+        destination: "/index.html"
