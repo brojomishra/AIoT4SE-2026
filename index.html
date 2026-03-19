@@ -33,6 +33,7 @@
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
+        <li><a href="#speakers">Speakers</a></li>
         <li><a href="#scope">Scope</a></li>
         <li><a href="#dates">Dates</a></li>
         <li><a href="#submission">Submission</a></li>
@@ -270,6 +271,21 @@
           innovation. By hosting the AIoT4SE–2026 Student Research Symposium, NIST University reaffirms its mission to
           empower the next generation of researchers to develop future-ready, smart, and sustainable solutions for
           global challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KEYNOTE SPEAKERS ===== -->
+  <section class="section" id="speakers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Speakers</span>
+        <h2 class="section-title">Keynote Speakers</h2>
+      </div>
+      <div class="speakers-gallery">
+        <img src="1.jpg" alt="Keynote Speaker 1" class="speaker-img" onclick="openLightbox(this.src)" />
+        <img src="2.jpg" alt="Keynote Speaker 2" class="speaker-img" onclick="openLightbox(this.src)" />
+        <img src="3.jpg" alt="Keynote Speaker 3" class="speaker-img" onclick="openLightbox(this.src)" />
       </div>
     </div>
   </section>
@@ -625,7 +641,30 @@
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     });
+
+    // === Lightbox ===
+    function openLightbox(src) {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      lightboxImg.src = src;
+      lightbox.classList.add('active');
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeLightbox(e) {
+      if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+        const lightbox = document.getElementById('lightbox');
+        lightbox.classList.remove('active');
+        document.body.classList.remove('no-scroll');
+      }
+    }
   </script>
+  <!-- ===== LIGHTBOX MODAL ===== -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Expanded Image" />
+  </div>
+
 </body>
 
 </html>

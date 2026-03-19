@@ -1,0 +1,77 @@
+CALL FOR PAPERS
+Student Research Symposium on
+AIoT Innovations for a Sustainable Environment (AIoT4SE–2026)
+9th April 2026 (Thursday) | Hybrid Mode
+Organized by 
+Department of Computer Science and Engineering
+NIST University, Berhampur–761008, Odisha, India
+About the Symposium
+The Department of Computer Science and Engineering, NIST University, Berhampur, is pleased to announce the Student Research Symposium on AIoT Innovations for a Sustainable Environment (AIoT4SE–2026), to be organized on the eve of World IoT Day 2026.
+AIoT4SE–2026 aims to provide a dedicated platform for Undergraduate, Postgraduate, and Research Scholars to present and discuss innovative research contributions in the rapidly emerging domain of Artificial Intelligence of Things (AIoT). The symposium emphasizes the integration of AI and IoT technologies to develop intelligent, energy-efficient, and sustainable solutions for addressing pressing environmental and societal challenges.
+The event will include keynote talks, technical paper presentations, poster sessions, prototype demonstrations, and expert interactions.
+Scope and Focus Areas
+Original and unpublished contributions are invited in (but not limited to) the following areas:
+•	AIoT Architectures for Sustainable Systems
+•	Edge Intelligence and Low-Power AIoT Devices
+•	Smart Energy Systems and Green Computing
+•	AIoT for Environmental Monitoring and Climate Analytics
+•	Precision Agriculture and Smart Irrigation
+•	Smart Cities and Sustainable Urban Infrastructure
+•	Industrial AIoT for Sustainable Manufacturing
+•	Secure, Trustworthy, and Privacy-Preserving AIoT Systems
+•	AI-Driven Data Analytics for Sustainability Applications
+•	Student Innovation Projects, Prototypes, and Case Studies
+Interdisciplinary submissions integrating AI, IoT, Data Science, Embedded Systems, Cybersecurity, and Sustainability are especially encouraged.
+Submission Categories
+Authors may submit their work under the following categories:
+•	Full Research Paper
+•	Short Paper / Work-in-Progress
+•	Poster Presentation
+•	Working Prototype / Demonstration
+•	Innovation Idea Pitch
+Important Dates
+•	Paper Submission Deadline: 26th March 2026
+•	Notification of Acceptance: 31st March 2026
+•	Camera-Ready Submission: 4th April 2026
+•	Symposium Date: 9th April 2026
+Submission Guidelines
+•	Papers must be original and not under consideration elsewhere.
+•	Submissions must adhere to the APA formatting guidelines 
+•	All submissions will undergo a peer-review process.
+•	Selected papers may be considered for publication in symposium proceedings / edited volume (subject to quality and review) / Atleast Google Scholar indexed journals.
+•	First author and corresponding author must be a student
+•	Papers should be in PDF format and submitted via  following link
+Target Participants
+•	B.Tech / B.E Students
+•	M.Tech / M.Sc Students
+•	PhD Scholars
+•	Interdisciplinary Student Teams
+Registration
+•	Students / Research scholars from India – Rs. 500/-
+•	Students / Research scholars from abroad - $50
+
+Contact Information
+Dr. Brojo Kishore Mishra
+Professor and Head
+Department of Computer Science and Engineering
+NIST University, Berhampur, Odisha, India
+bkmishra@nist.edu / +91 9437875808
+AIoT4SE–2026
+Intelligent Technologies for a Sustainable Tomorrow
+
+
+ 
+
+Subject : Invitation to Participate – AIoT4SE–2026 Student Research Symposium 
+
+Dear Sir/Madam,
+Greetings from the Department of Computer Science and Engineering, NIST University, Berhampur.
+We are pleased to invite you and your students to participate in the Student Research Symposium on AIoT Innovations for a Sustainable Environment (AIoT4SE–2026), scheduled on 9th April 2026 (Thursday) in hybrid mode.
+Organized on the eve of World IoT Day 2026, the symposium aims to provide a vibrant platform for Undergraduate, Postgraduate, and Research Scholars to present research papers, innovative ideas, and working prototypes in the emerging domain of Artificial Intelligence of Things (AIoT) for sustainable applications.
+We warmly encourage submissions and participation from your institution.
+We look forward to your active involvement.
+With regards,
+Dr. Brojo Kishore Mishra
+Professor & Head, CSE
+NIST University
+
